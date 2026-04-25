@@ -1,16 +1,24 @@
 import React from 'react';
-import { Router } from 'react-router-dom';
+import Navbar from './components/Navbar';
+import ScamTicker from './components/ScamTicker';
+import Hero from './components/Hero';
+import BlogSection from './components/BlogSection';
+import Chatbot from './components/Chatbot';
+import ContactForm from './components/ContactForm';
+import Footer from './components/Footer';
 
-import GlobalStyles from './assets/styles/global';
-import Routes from './routes';
-import history from './routes/history';
-
-export default function App() {
+function App() {
   return (
-    <Router history={history}>
-      <GlobalStyles />
-
-      <Routes />
-    </Router>
+    <div className="min-h-screen bg-cyber-dark font-hindi">
+      <Navbar />
+      <ScamTicker />
+      <Hero />
+      <BlogSection />
+      <Chatbot />
+      <ContactForm />
+      <Footer />
+    </div>
   );
 }
+
+export default App;
